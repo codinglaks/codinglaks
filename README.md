@@ -1,16 +1,97 @@
-## Hi there 👋
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <img src="assets/banner.gif" alt="Lakshya Singh - Full Stack Web Developer" width="100%"/>
+    </td>
+  </tr>
+</table>
 
-<!--
-**codinglaks/codinglaks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=Hi%2C+I%27m+Lakshya+Singh+%F0%9F%91%8B;Full+Stack+Web+Developer;BCA+Student+%7C+Freelancer;I+turn+ideas+into+clean%2C+fast+web+apps" alt="Typing animation"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub><i>Crafting thoughtful code for better products and a stronger digital future.</i></sub>
+
+</div>
+
+---
+
+<h2 align="center">👨‍💻 About Me</h2>
+
+- 🎓 Pursuing **BCA (2023–2026)**, based in **Prayagraj, India**
+- 💻 I build responsive, fast web apps: calculators, productivity tools and portfolio sites
+- 🎨 I also freelance in **web development, photo editing and video editing**
+- 🌱 Learning and improving every day by building real projects
+- 🤝 Open to **freelance work and collaborations**
+
+---
+
+<h2 align="center">🛠️ Skills, Tools & Languages</h2>
+
+| Category | Stack | Details |
+|:--|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" alt="Languages"/> | HTML5, CSS3, JavaScript, Python |
+| **Backend** | <img src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Backend"/> | Flask for form handling and email |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools"/> | Git, GitHub, VS Code |
+| **Deployment** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,github&theme=dark" alt="Deployment"/> | Cloudflare Workers, Vercel, GitHub Pages |
+| **Creative** | 🎬 🖼️ | Photo editing, Video editing |
+
+---
+
+<h2 align="center">🚀 Projects & Repositories</h2>
+
+| Project | What it does | Tech | Links |
+|:--|:--|:--|:--|
+| **[MetriFlow](https://github.com/codinglaks/MetriFlow)** | Modern scientific calculator and versatile unit converter | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://codinglaks.github.io/MetriFlow/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/MetriFlow) |
+| **[CalFlow](https://github.com/codinglaks/CalFlow)** | Responsive app with Calendar, Clock, Calculator and an AI chatbot | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://codinglaks.github.io/CalFlow/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/CalFlow) |
+| **[CoreLife](https://github.com/codinglaks/CoreLife)** | Personal digital hub bringing my skills, projects and social profiles together | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://corelife.connect-lakshya.workers.dev/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/CoreLife) |
+| **[Portfolio-Web-Dev](https://github.com/codinglaks/Portfolio-Web-Dev)** | Portfolio with a dark/light theme switcher, animated UI and a working contact form | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://codinglaks.github.io/Portfolio-Web-Dev/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/Portfolio-Web-Dev) |
+
+<div align="center">
+
+<sub>More work on my <a href="https://github.com/codinglaks?tab=repositories">GitHub repositories</a></sub>
+
+</div>
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=codinglaks&show_icons=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&ring_color=A78BFA&border_color=7C3AED" width="49%" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=codinglaks&layout=compact&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=7C3AED" width="49%" alt="Top Languages"/>
+
+<img src="https://streak-stats.demolab.com/?user=codinglaks&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&stroke=30363D&border=7C3AED" width="100%" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<div align="center">
+
+<p>
+  Just support and connect with me on different social media platforms.
+  <br/>
+  Open to freelance work, collaborations and new ideas.
+</p>
+
+<a href="https://linkedin.openinapp.co/kh1tn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://yt.openinapp.co/ii14g"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://codinglaks.github.io/Portfolio-Web-Dev/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:laksing2240@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://wa.me/919369718652"><img src="https://img.shields.io/badge/Business_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Business WhatsApp"/></a>
+
+<br/><br/>
+
+<sub>📧 laksing2240@gmail.com &nbsp;•&nbsp; 💼 Business WhatsApp: +91 93697 18652</sub>
+
+<br/><br/>
+
+<sub>✨ Thanks for visiting my profile. Happy coding! 💻</sub>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=100&section=footer" width="100%" alt="footer"/>
