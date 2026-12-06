@@ -30,11 +30,10 @@
 
 | Category | Stack | Details |
 |:--|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark" alt="Languages"/> | HTML5, CSS3, JavaScript, Python |
+| **Languages** | <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp&theme=dark" alt="Languages"/> | HTML5, CSS3, JavaScript, Python, C, C++ |
 | **Backend** | <img src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Backend"/> | Flask for form handling and email |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools"/> | Git, GitHub, VS Code |
-| **Deployment** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,github&theme=dark" alt="Deployment"/> | Cloudflare Workers, Vercel, GitHub Pages |
-| **Creative** | 🎬 🖼️ | Photo editing, Video editing |
+| **Deployment** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,github,firebase&theme=dark" alt="Deployment"/> | Cloudflare Workers, Vercel, GitHub Pages, Firebase |
 
 ---
 
@@ -81,6 +80,7 @@
 <a href="https://linkedin.openinapp.co/kh1tn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://yt.openinapp.co/ii14g"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://codinglaks.github.io/Portfolio-Web-Dev/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://leetcode.com/u/codinglakshya/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="mailto:laksing2240@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://wa.me/919369718652"><img src="https://img.shields.io/badge/Business_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Business WhatsApp"/></a>
 
