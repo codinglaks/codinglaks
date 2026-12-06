@@ -18,11 +18,7 @@
 
 <h2 align="center">👨‍💻 About Me</h2>
 
-- 🎓 Pursuing **BCA (2023–2026)**, based in **Prayagraj, India**
-- 💻 I build responsive, fast web apps: calculators, productivity tools and portfolio sites
-- 🎨 I also freelance in **web development, photo editing and video editing**
-- 🌱 Learning and improving every day by building real projects
-- 🤝 Open to **freelance work and collaborations**
+I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj, India, focused on building responsive, fast and user-friendly web applications. I have designed and deployed projects including a scientific calculator and unit converter, a productivity app and a personal portfolio, using HTML, CSS, JavaScript, Python and Firebase. I take a project from idea to deployment with attention to clean code and usability. I sharpen my problem-solving on LeetCode in C, C++ and Python, and I treat every bug and every project as a chance to grow. I am open to full-time roles, internships, freelance work and collaborations.
 
 ---
 
@@ -78,9 +74,9 @@
 </p>
 
 <a href="https://linkedin.openinapp.co/kh1tn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/codinglakshya/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="https://yt.openinapp.co/ii14g"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <a href="https://codinglaks.github.io/Portfolio-Web-Dev/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://leetcode.com/u/codinglakshya/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 <a href="mailto:laksing2240@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://wa.me/919369718652"><img src="https://img.shields.io/badge/Business_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Business WhatsApp"/></a>
 
