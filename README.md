@@ -82,6 +82,8 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <br/><br/>
 
+hello
+
 <sub>📧 laksing2240@gmail.com &nbsp;•&nbsp; 💼 Business WhatsApp: +91 93697 18652</sub>
 
 <br/><br/>
