@@ -1,3 +1,4 @@
+```html
 <table align="center" width="100%">
   <tr>
     <td align="center">
@@ -54,7 +55,7 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=codinglaks&show_icons=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&ring_color=A78BFA&border_color=7C3AED" width="49%" alt="GitHub Stats"/>
+<img src="https://ghstats.dev/api/card?username=codinglaks&theme=sunset" width="49%" alt="GitHub Stats"/>
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=codinglaks&layout=compact&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=7C3AED" width="49%" alt="Top Languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=codinglaks&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&stroke=30363D&border=7C3AED" width="100%" alt="GitHub Streak"/>
@@ -93,3 +94,4 @@ hello
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=100&section=footer" width="100%" alt="footer"/>
+```
