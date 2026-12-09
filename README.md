@@ -16,6 +16,25 @@
 
 ---
 
+<h2 align="center">💻 Quick Intro</h2>
+
+```bash
+lakshya@github:~$ whoami
+Lakshya Singh | Full Stack Web Developer
+
+lakshya@github:~$ cat about.txt
+location   : Prayagraj, India
+education  : BCA (2023–2026)
+focus      : Responsive, fast and user-friendly web apps
+stack      : HTML, CSS, JavaScript, Python, Firebase
+practice   : LeetCode in C, C++ and Python
+status     : Open to full-time roles, internships, freelance and collaborations
+
+lakshya@github:~$ _
+```
+
+---
+
 <h2 align="center">👨‍💻 About Me</h2>
 
 I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj, India, focused on building responsive, fast and user-friendly web applications. I have designed and deployed projects including a scientific calculator and unit converter, a productivity app and a personal portfolio, using HTML, CSS, JavaScript, Python and Firebase. I take a project from idea to deployment with attention to clean code and usability. I sharpen my problem-solving on LeetCode in C, C++ and Python, and I treat every bug and every project as a chance to grow. I am open to full-time roles, internships, freelance work and collaborations.
@@ -63,6 +82,20 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 ---
 
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codinglaks/codinglaks/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codinglaks/codinglaks/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/codinglaks/codinglaks/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</picture>
+
+</div>
+
+---
+
 <h2 align="center">🤝 Let's Connect</h2>
 
 <div align="center">
@@ -87,6 +120,16 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 <br/><br/>
 
 <sub>✨ Thanks for visiting my profile. Happy coding! 💻</sub>
+
+</div>
+
+---
+
+<h2 align="center">⚡ My Coding Buddy</h2>
+
+<div align="center">
+
+<img src="assets/dev-pikachu.svg" alt="Animated Pikachu coding on a laptop" width="60%"/>
 
 </div>
 
