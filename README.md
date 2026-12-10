@@ -1,7 +1,17 @@
 <table align="center" width="100%">
   <tr>
     <td align="center">
+      <img src="assets/banner-top.svg" alt="" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <img src="assets/banner.gif" alt="Lakshya Singh - Full Stack Web Developer" width="100%"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/banner-bottom.svg" alt="" width="100%"/>
     </td>
   </tr>
 </table>
@@ -52,7 +62,7 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <h2 align="center">🚀 Projects & Repositories</h2>
 
-<img align="left" src="assets/projects/metriflow-preview.svg" width="270" alt="MetriFlow website preview"/>
+<img align="left" src="assets/projects/metriflow-preview.svg" width="290" alt="MetriFlow website preview"/>
 
 ### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [MetriFlow](https://github.com/codinglaks/MetriFlow)
 
@@ -65,7 +75,7 @@ Modern scientific calculator and versatile unit converter.
 
 <br clear="left"/>
 
-<img align="left" src="assets/projects/calflow-preview.svg" width="270" alt="CalFlow website preview"/>
+<img align="left" src="assets/projects/calflow-preview.svg" width="290" alt="CalFlow website preview"/>
 
 ### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [CalFlow](https://github.com/codinglaks/CalFlow)
 
@@ -78,7 +88,7 @@ Responsive app with Calendar, Clock, Calculator and an AI chatbot.
 
 <br clear="left"/>
 
-<img align="left" src="assets/projects/corelife-preview.svg" width="270" alt="CoreLife website preview"/>
+<img align="left" src="assets/projects/corelife-preview.svg" width="290" alt="CoreLife website preview"/>
 
 ### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [CoreLife](https://github.com/codinglaks/CoreLife)
 
@@ -91,7 +101,7 @@ Personal digital hub bringing my skills, projects and social profiles together.
 
 <br clear="left"/>
 
-<img align="left" src="assets/projects/portfolio-web-dev-preview.svg" width="270" alt="Portfolio-Web-Dev website preview"/>
+<img align="left" src="assets/projects/portfolio-web-dev-preview.svg" width="290" alt="Portfolio-Web-Dev website preview"/>
 
 ### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [Portfolio-Web-Dev](https://github.com/codinglaks/Portfolio-Web-Dev)
 
