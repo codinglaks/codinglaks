@@ -62,57 +62,64 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <h2 align="center">🚀 Projects & Repositories</h2>
 
-<img align="left" src="assets/projects/metriflow-preview.svg" width="290" alt="MetriFlow website preview"/>
-
-### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [MetriFlow](https://github.com/codinglaks/MetriFlow)
-
-Modern scientific calculator and versatile unit converter.
-
-🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
-
-<a href="https://github.com/codinglaks/MetriFlow"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
-<a href="https://codinglaks.github.io/MetriFlow/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
-
-<br clear="left"/>
-
-<img align="left" src="assets/projects/calflow-preview.svg" width="290" alt="CalFlow website preview"/>
-
-### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [CalFlow](https://github.com/codinglaks/CalFlow)
-
-Responsive app with Calendar, Clock, Calculator and an AI chatbot.
-
-🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
-
-<a href="https://github.com/codinglaks/CalFlow"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
-<a href="https://codinglaks.github.io/CalFlow/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
-
-<br clear="left"/>
-
-<img align="left" src="assets/projects/corelife-preview.svg" width="290" alt="CoreLife website preview"/>
-
-### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [CoreLife](https://github.com/codinglaks/CoreLife)
-
-Personal digital hub bringing my skills, projects and social profiles together.
-
-🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
-
-<a href="https://github.com/codinglaks/CoreLife"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
-<a href="https://corelife.connect-lakshya.workers.dev/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
-
-<br clear="left"/>
-
-<img align="left" src="assets/projects/portfolio-web-dev-preview.svg" width="290" alt="Portfolio-Web-Dev website preview"/>
-
-### <img src="assets/icons/repo.svg" height="24" align="absmiddle" alt=""/> [Portfolio-Web-Dev](https://github.com/codinglaks/Portfolio-Web-Dev)
-
-Portfolio with a dark/light theme switcher, animated UI and a working contact form.
-
-🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
-
-<a href="https://github.com/codinglaks/Portfolio-Web-Dev"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
-<a href="https://codinglaks.github.io/Portfolio-Web-Dev/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
-
-<br clear="left"/>
+<table width="100%">
+  <tr>
+    <td width="330" align="center" valign="middle">
+      <a href="https://codinglaks.github.io/MetriFlow/"><img src="assets/projects/metriflow-preview.svg" width="300" alt="MetriFlow website preview"/></a>
+    </td>
+    <td valign="middle">
+      <h3><img src="assets/icons/repo.svg" height="22" align="absmiddle" alt=""/> <a href="https://github.com/codinglaks/MetriFlow">MetriFlow</a></h3>
+      <p>Modern scientific calculator and versatile unit converter.</p>
+      <p>🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript</p>
+      <p>
+        <a href="https://github.com/codinglaks/MetriFlow"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+        <a href="https://codinglaks.github.io/MetriFlow/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="330" align="center" valign="middle">
+      <a href="https://codinglaks.github.io/CalFlow/"><img src="assets/projects/calflow-preview.svg" width="300" alt="CalFlow website preview"/></a>
+    </td>
+    <td valign="middle">
+      <h3><img src="assets/icons/repo.svg" height="22" align="absmiddle" alt=""/> <a href="https://github.com/codinglaks/CalFlow">CalFlow</a></h3>
+      <p>Responsive app with Calendar, Clock, Calculator and an AI chatbot.</p>
+      <p>🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript</p>
+      <p>
+        <a href="https://github.com/codinglaks/CalFlow"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+        <a href="https://codinglaks.github.io/CalFlow/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="330" align="center" valign="middle">
+      <a href="https://corelife.connect-lakshya.workers.dev/"><img src="assets/projects/corelife-preview.svg" width="300" alt="CoreLife website preview"/></a>
+    </td>
+    <td valign="middle">
+      <h3><img src="assets/icons/repo.svg" height="22" align="absmiddle" alt=""/> <a href="https://github.com/codinglaks/CoreLife">CoreLife</a></h3>
+      <p>Personal digital hub bringing my skills, projects and social profiles together.</p>
+      <p>🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript</p>
+      <p>
+        <a href="https://github.com/codinglaks/CoreLife"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+        <a href="https://corelife.connect-lakshya.workers.dev/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="330" align="center" valign="middle">
+      <a href="https://codinglaks.github.io/Portfolio-Web-Dev/"><img src="assets/projects/portfolio-web-dev-preview.svg" width="300" alt="Portfolio-Web-Dev website preview"/></a>
+    </td>
+    <td valign="middle">
+      <h3><img src="assets/icons/repo.svg" height="22" align="absmiddle" alt=""/> <a href="https://github.com/codinglaks/Portfolio-Web-Dev">Portfolio-Web-Dev</a></h3>
+      <p>Portfolio with a dark/light theme switcher, animated UI and a working contact form.</p>
+      <p>🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript</p>
+      <p>
+        <a href="https://github.com/codinglaks/Portfolio-Web-Dev"><img src="https://img.shields.io/badge/Repository-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+        <a href="https://codinglaks.github.io/Portfolio-Web-Dev/"><img src="https://img.shields.io/badge/Live_Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Website"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
