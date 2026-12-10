@@ -22,13 +22,11 @@
 lakshya@github:~$ whoami
 Lakshya Singh | Full Stack Web Developer
 
-lakshya@github:~$ cat about.txt
-location   : Prayagraj, India
-education  : BCA (2023–2026)
-focus      : Responsive, fast and user-friendly web apps
-stack      : HTML, CSS, JavaScript, Python, Firebase
-practice   : LeetCode in C, C++ and Python
-status     : Open to full-time roles, internships, freelance and collaborations
+lakshya@github:~$ cat profile.txt
+location  : Prayagraj, India
+education : BCA (2023-2026)
+stack     : HTML, CSS, JavaScript, Python, Flask
+status    : Open to roles, internships and freelance work
 
 lakshya@github:~$ _
 ```
@@ -54,12 +52,49 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <h2 align="center">🚀 Projects & Repositories</h2>
 
-| Project | What it does | Tech | Links |
-|:--|:--|:--|:--|
-| **[MetriFlow](https://github.com/codinglaks/MetriFlow)** | Modern scientific calculator and versatile unit converter | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://codinglaks.github.io/MetriFlow/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/MetriFlow) |
-| **[CalFlow](https://github.com/codinglaks/CalFlow)** | Responsive app with Calendar, Clock, Calculator and an AI chatbot | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://codinglaks.github.io/CalFlow/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/CalFlow) |
-| **[CoreLife](https://github.com/codinglaks/CoreLife)** | Personal digital hub bringing my skills, projects and social profiles together | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://corelife.connect-lakshya.workers.dev/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/CoreLife) |
-| **[Portfolio-Web-Dev](https://github.com/codinglaks/Portfolio-Web-Dev)** | Portfolio with a dark/light theme switcher, animated UI and a working contact form | HTML, CSS, JavaScript | [![Live](https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://codinglaks.github.io/Portfolio-Web-Dev/) [![Code](https://img.shields.io/badge/Source-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/codinglaks/Portfolio-Web-Dev) |
+### <img src="assets/icons/repo.svg" height="26" align="absmiddle" alt=""/> [MetriFlow](https://github.com/codinglaks/MetriFlow)
+
+Modern scientific calculator and versatile unit converter.
+
+<a href="https://codinglaks.github.io/MetriFlow/"><img src="assets/projects/metriflow-preview.svg" width="80%" alt="MetriFlow website preview"/></a>
+
+🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
+
+🔗 **Repository:** [github.com/codinglaks/MetriFlow](https://github.com/codinglaks/MetriFlow)
+&nbsp;&nbsp;🌐 **Live Website:** [codinglaks.github.io/MetriFlow](https://codinglaks.github.io/MetriFlow/)
+
+### <img src="assets/icons/repo.svg" height="26" align="absmiddle" alt=""/> [CalFlow](https://github.com/codinglaks/CalFlow)
+
+Responsive app with Calendar, Clock, Calculator and an AI chatbot.
+
+<a href="https://codinglaks.github.io/CalFlow/"><img src="assets/projects/calflow-preview.svg" width="80%" alt="CalFlow website preview"/></a>
+
+🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
+
+🔗 **Repository:** [github.com/codinglaks/CalFlow](https://github.com/codinglaks/CalFlow)
+&nbsp;&nbsp;🌐 **Live Website:** [codinglaks.github.io/CalFlow](https://codinglaks.github.io/CalFlow/)
+
+### <img src="assets/icons/repo.svg" height="26" align="absmiddle" alt=""/> [CoreLife](https://github.com/codinglaks/CoreLife)
+
+Personal digital hub bringing my skills, projects and social profiles together.
+
+<a href="https://corelife.connect-lakshya.workers.dev/"><img src="assets/projects/corelife-preview.svg" width="80%" alt="CoreLife website preview"/></a>
+
+🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
+
+🔗 **Repository:** [github.com/codinglaks/CoreLife](https://github.com/codinglaks/CoreLife)
+&nbsp;&nbsp;🌐 **Live Website:** [corelife.connect-lakshya.workers.dev](https://corelife.connect-lakshya.workers.dev/)
+
+### <img src="assets/icons/repo.svg" height="26" align="absmiddle" alt=""/> [Portfolio-Web-Dev](https://github.com/codinglaks/Portfolio-Web-Dev)
+
+Portfolio with a dark/light theme switcher, animated UI and a working contact form.
+
+<a href="https://codinglaks.github.io/Portfolio-Web-Dev/"><img src="assets/projects/portfolio-web-dev-preview.svg" width="80%" alt="Portfolio-Web-Dev website preview"/></a>
+
+🟠 HTML &nbsp; 🟣 CSS &nbsp; 🟡 JavaScript
+
+🔗 **Repository:** [github.com/codinglaks/Portfolio-Web-Dev](https://github.com/codinglaks/Portfolio-Web-Dev)
+&nbsp;&nbsp;🌐 **Live Website:** [codinglaks.github.io/Portfolio-Web-Dev](https://codinglaks.github.io/Portfolio-Web-Dev/)
 
 <div align="center">
 
@@ -73,10 +108,10 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=codinglaks&show_icons=true&include_all_commits=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&ring_color=A78BFA&border_color=7C3AED" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=codinglaks&layout=compact&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=7C3AED" width="49%" alt="Top Languages"/>
+<img src="https://github-readme-stats.shion.dev/api?username=codinglaks&show_icons=true&include_all_commits=true&card_width=495&border_radius=10&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&ring_color=A78BFA&border_color=7C3AED" width="49%" alt="GitHub Stats"/>
+<img src="https://streak-stats.demolab.com/?user=codinglaks&border_radius=10&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&stroke=30363D&border=7C3AED" width="49%" alt="GitHub Streak"/>
 
-<img src="https://streak-stats.demolab.com/?user=codinglaks&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&stroke=30363D&border=7C3AED" width="100%" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=codinglaks&layout=compact&card_width=1000&border_radius=10&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=7C3AED" width="98%" alt="Top Languages"/>
 
 </div>
 
@@ -129,7 +164,9 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <div align="center">
 
-<img src="assets/dev-pikachu.svg" alt="Animated Pikachu coding on a laptop" width="60%"/>
+<img src="assets/dev-pikachu.svg" alt="Animated Pikachu coding on a laptop" width="70%"/>
+
+<sub><i>Always coding, always building.</i></sub>
 
 </div>
 
