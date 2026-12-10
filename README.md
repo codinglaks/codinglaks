@@ -133,10 +133,10 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=codinglaks&show_icons=true&include_all_commits=true&card_width=495&border_radius=10&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&ring_color=A78BFA&border_color=7C3AED" width="49%" alt="GitHub Stats"/>
-<img src="https://streak-stats.demolab.com/?user=codinglaks&border_radius=10&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&stroke=30363D&border=7C3AED" width="49%" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.shion.dev/api?username=codinglaks&show_icons=true&card_width=495&border_radius=10&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&ring_color=A78BFA&border_color=7C3AED" width="48%" alt="GitHub Stats"/>
+<img src="https://streak-stats.demolab.com/?user=codinglaks&border_radius=10&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=8B949E&stroke=30363D&border=7C3AED" width="48%" alt="GitHub Streak"/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=codinglaks&layout=compact&card_width=1000&border_radius=10&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=7C3AED" width="98%" alt="Top Languages"/>
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=codinglaks&layout=compact&card_width=1000&border_radius=10&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&border_color=7C3AED" width="97%" alt="Top Languages"/>
 
 </div>
 
