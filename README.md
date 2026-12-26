@@ -196,5 +196,3 @@ I am a Full Stack Web Developer and a BCA graduate (2023–2026) from Prayagraj,
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=100&section=footer" width="100%" alt="footer"/>
-
-hello
